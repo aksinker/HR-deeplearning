@@ -8,3 +8,5 @@
 
 | 학습 개수 / 시험 개수 | 254 / 64 |
 | --- | --- |
+
+자료 출처 : https://baseballsavant.mlb.com/leaderboard/custom?year=2026&type=batter&filter=&min=250&selections=player_age%2Cab%2Cpa%2Chome_run%2Cavg_swing_speed%2Cexit_velocity_avg%2Claunch_angle_avg%2Csweet_spot_percent&chart=false&x=ab&y=ab&r=no&chartType=beeswarm&sort=sweet_spot_percent&sortDir=desc
